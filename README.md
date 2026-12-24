@@ -4,7 +4,7 @@
 
 Research: pricing prediction markets as incomplete markets — which pricing measure the market selects, and the calibration wedge it leaves. Sole-authored working paper, presented at RBFC 2026 (VU Amsterdam): the Wang transform as a one-parameter selection rule, estimated by MLE on 291,309 resolved contracts across 6 platforms.
 
-[Site](https://yichengyang-ethan.github.io/) · [SSRN](https://ssrn.com/abstract=6468338) · [LinkedIn](https://linkedin.com/in/ethan85) · [yy85@illinois.edu](mailto:yy85@illinois.edu)
+[Site](https://yichengyang-ethan.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=R1-VY4wAAAAJ&hl=en) · [SSRN](https://ssrn.com/abstract=6468338) · [LinkedIn](https://linkedin.com/in/ethan85) · [yy85@illinois.edu](mailto:yy85@illinois.edu)
 
 **Open source**: GSoC 2026 @ PyMC (Streaming Variational Inference) — out-of-core `DataLoader` for minibatch ADVI, [shipped in pymc-extras v0.15.0](https://github.com/pymc-devs/pymc-extras/pull/698) · [out-of-core minibatch ADVI on a financial tick stream](https://github.com/pymc-devs/pymc-examples/pull/892) · merged fixes to [PyMC #882](https://github.com/pymc-devs/pymc-examples/pull/882) · fix merged in [CVXPY #3256](https://github.com/cvxpy/cvxpy/pull/3256)
 
